@@ -14,6 +14,9 @@ Pressing 'Q' will cause all buttons in the scene to change size.
 Pressing 'R' will cause all buttons in the scene to go to a specific point of the screen.
 
 In the 'NQ_ButtonManager' script, you can change the color, position, and print of the new instantiated buttons.
+
 You can change the color of the new buttons by taking out 'blue' in SetColor() and replace it with a color of your choosing.
-same can be done for positioning of the newly instantiated button by taking out Random.Range(0, 500),Random.Range(0,500)) and putting in positons of your choice.
+
+Same can be done for positioning of the newly instantiated button by taking out Random.Range(0, 500),Random.Range(0,500)) and putting in positons of your choice.
+
 You can change the print out of the button by taking out 'Did my thing' in the print of DidYourThing().
