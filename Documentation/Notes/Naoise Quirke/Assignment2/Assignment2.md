@@ -7,6 +7,7 @@
 #####Methods: Clicked(), SetPosition(), SetColor(), setAction().
 
 Description: I want to make a prefab of a button which when a specific key on the keyboard is pressed e.g. F, then the method Clicked() should activate and preform an command e.g. printing to the console that the words 'Command successful'.
+
 Testing: When you play the scene in Assignment 2, click on the preexisting button. it will print the message 'Did a thing' and change color to purple for as long as it is pressed.
 Pressing 'K' on your keyboard will instantiate another button to the scene.
 Pressing 'Q' will cause all buttons in the scene to change size.
