@@ -1,6 +1,6 @@
 #Assignment 2 
 
-##Scene: NQ_Assignment 2. 
+##Scene: Assets/Naoise Quirke/Assignment2/Scene/NQ_Assignment 2. 
 
 #####Prefabs: Button.
 
