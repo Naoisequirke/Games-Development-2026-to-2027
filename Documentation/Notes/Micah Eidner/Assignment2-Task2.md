@@ -52,3 +52,26 @@ The following variables have a get/set function attached.
  - IsScreenOverlay (If the bar is supposed to stick to the screen or not)
  - IsTesting (Required if using inspector to change variables, or expecting a debug message)
  - Text (Used for modifying textmeshpro attributes directly. Changing text via code not recommended.)
+
+
+
+Testing Feedback:
+The testing plan is slightly vaugue on line 25 as it does't mention accessing the script file to find the .isTesting.
+
+Explanation is good as it is very descriptive of every working part in the script.
+
+Prefabs both display with no issue and color changes when playing the scene.
+
+Changed the value of the Bar Max inside unity to twenty and bar moved from last time when I pressed play.
+
+The purpose of _testing is unclear to me as the Bar Max changes when I set variables to 15 then 5 afterwards regardless of whether or not it was true or false in the script.
+
+Current, BarMax, BarMin, MainColor, BackgoundColor work in inspector with no issue.
+
+Changed Title variable to 'Ron James', to no effect.
+
+After much testing, I have finally found the .isTesting variable in the inspector and found out that its there and that the script is not supposed to be accessed at all(Whoops).
+
+All variables change take effect when changed in inspector during play and 'Ron James' showed up as stated in the test plan.
+
+Bar vanished when I disabled .is_screen_overly in inspector as said in test plan.
